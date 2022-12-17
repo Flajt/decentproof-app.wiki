@@ -1,0 +1,16 @@
+# FAQ
+
+*Q*: Why can't I view the audio files after creating and submitting them?
+*A*: Currently there is no flutter plugin that allows access to the device storage for audio files. I'm currently waiting for an open issue to resolve which might add the functionality. 
+
+*Q*: How can I access my audio files then?
+*A*: It's recommended that you use the Share Button on the top right of the submission page. However, if you have forgotten to do that, you would need to install a different file explorer e.g. [X-Plore](https://play.google.com/store/apps/details?id=com.lonelycatgames.Xplore). If you than go to the following path: "/storage/emulated/0/android/data/de.triskalion.decentproof.decentproof/pordcasts" you will be able to access your audio files. If you go one folder up, you can also access your videos and images in case they are not in your gallery.
+
+*Q*: How can I stay up to date?
+*A*: Currently only via the Github page or release notes. I'm also considering setting up a Mastodon account in the future.
+
+*Q*: I've shared my file via messenger, why does it now say it's invalid?
+*A*: Most messengers these days delete file metadata to protect your privacy, but this will also alter the file, resulting in a different hash that can't be found in the IOTA tangle. 
+
+*Q*: How can I share my files without deleting the metadata data?
+*A*: E-Mail is one option, you might also be able to upload it to e.g. Google Drive, One Drive, and similar, or just move it via USB. In the future, I will add a list of services that don't remove your metadata. Feel free to contribute to it.
