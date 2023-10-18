@@ -7,11 +7,11 @@ On IOS there is no option to donate/tip as it is apparently not possible to use 
 
 ## Future
 
-The goal is to keep the app 100% free to use without the need for any purchases.<br>
-As it's highly likely that people won't donate I'm thinking about other ways to monetise this 
+The goal is to keep the app 100% free to use without the need for any purchases. (If that is viable)<br>
+As it's highly likely that people won't donate I'm thinking about other ways to monetise this. <br>
 To accomplish this I'm currently thinking of implementing ads or building a storage solution for files but I'm not sure yet.<br> 
 As I can understand that not everybody like ads, I'm open for ideas.<br>
-If by any way someone reading this knows about a privacy friendly ad service, I would also like to know.<br>
+If by any way someone reading this knows about a privacy friendly ad service, please let me know.<br>
 
 ### Environment 
 As WEB3 services, (and digital services in general) have quite an impact on the climate my goal is also to offset emissions via donating parts of any donations/income to some helpful projects. Recommendations are appreciated.
