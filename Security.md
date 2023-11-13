@@ -1,5 +1,7 @@
 As security is paramount to this project I will explain my attempts to secure everything. All feedback from professionals is appreciated!
 
+> Note: While I'm trying my best to secure the project, no app / service can be a 100% secure!
+
 ## Device Integrity
 
 Rooted or jailbroken devices prevent quite a challenge for app security. To prevent this from happening, the app uses: [AppCheck](https://firebase.google.com/products/app-check) which is build on SafetyNet, AppAttest and DeviceCeck (the first is for android everything else for IOS). <br>
@@ -11,8 +13,28 @@ Securing the API without accounts is quite challenging. This lead me to be using
 
 ## API Keys
 
-The keys are stored on the device with the help of KeyChain and encrypted Shared preferences. For this the [flutter_secure_storag](https://pub.dev/packages/flutter_secure_storage) package is used. In the backend the keys are stored via [Deta Base](https://docs.deta.sh/docs/base/about/)
+The keys are stored on the device with the help of KeyChain and encrypted Shared preferences. For this the [flutter_secure_storag](https://pub.dev/packages/flutter_secure_storage) package is used. In the backend the keys are stored via [SCW Secret Manager](https://www.scaleway.com/en/secret-manager/)
 
 ## Firebase and Private Key
-The firebase and Private Key are stored on [Deta Drive](https://docs.deta.sh/docs/drive/about), which is encrypted at rest. Currently I'm also considering rotating signature keys to prevent issues in case of a hack or leak.
+The firebase and Private Key are stored in encrypted env variables. Currently I'm also considering rotating signature keys to prevent issues in case of a hack or leak.
+
+## E-Mail Encryption
+If you add your E-Mail address to get the proof certificates, the app will "share" your E-Mail in the webhook URL, but encrypted.
+
+This way I don't need to setup a db, which keeps data collection and cost lower. 
+To encrypt your E-Mail I've followed [BSI](https://www.bsi.bund.de/EN/Home/home_node.html) [recommendations](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-1.pdf?__blob=publicationFile&v=6) (see section 2.1 and 2.2)
+Your E-Mail is encrypted via AES-GCM encryption. IVs change for every request and are randomized, as required.
+
+Encryption happends server side, not client side, since that seems overkill as the data is send securely via SSL and is additionally secured via SSL pinning, to prevent MITM attacks.
+
+
+## Threat Model
+
+TODO
+
+## Note:
+If you happen to know some nice ressources which explain certain concepts mentioned here, please let me know! I want to make this section easy to understand for non technical people as well.
+
+
+
 
