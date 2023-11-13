@@ -16,20 +16,30 @@ After having is done the hash and file path be passed to the next stage, the Sub
 
 Here the hash will be displayed and the file path is used if you want to share the file).
 If you now press on submit, the app will simply send the hash to the backend, where it will be signed.
-For this [ECDSA](https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm) algorithm is used, which will sign the hash with the private key of the backend and return it to the app. This is done to prevent other apps claiming to be this one, as everyone can post anything the IOTA tangle. 
+For this [ECDSA](https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm) algorithm is used, which will sign the hash with the private key of the backend and return it to the app. This is done to prevent other apps claiming to be this one, as everyone can post anything to Blockchains. 
 
-## IOTA Tangle
+## Blockchains
 
-After the signed hash is returned the data to send to the IOTA Tangle is being put together. It includes a version, current date time, the hash and signature. The header for the messages is DecentProofApp:<First-Parts-Of-The-Hash>. And then it will be hex encoded and posted to the IOTA Tangle.
-You will get the associated message id (displayed in orange). Click next to it to view it in the Tangle.
+After a signature has been applied the data is send to originstamp, this is a service which sends the hash to the blockchain. I'm attaching the signature as comment which allows me to verify the originality later on. Originstamp will now in turn submit the data to the Bitcoin and Etherium chains, which takes approx. 24h. Afterwards you can easily verify if a file has been modified or not.
+
+If you have attached your E-Mail in the settings, it will be send to the backend, encrypted, and together with the IV attached to a webhook callback. As soon as your data has been persisted, you will get an E-Mail with a document which allows you to verify your file independantly of the app. (Note: Signatures can't be verified, so for now try to use the app whenever possible)
 
 ## Verifying
+
+### In App
 
 The process is rather simple:
 1. You select your file to verify
 2. The file is hashed
-3. The message header is reconstructed by the app to look like this:DecentProofApp:<First-Parts-Of-The-Hash>
-4. After this is done the app searches for the message header which fits
-5. If found it will attempt to verify the included signature with the (currently) hardcoded public key in the app
+3. The backend queries originstamp for a submission against the hash
+4. If found the app retrives the stored data
+5. Now the app attempts to verify theincluded signature with the (currently) hardcoded public key in the app
 6. If everything is fine the app will tell you so
-7. You can press next to the message id to view everything in the IOTA tangle.
+7. You can view your transaction in a blockchain explorer for further information.
+
+### By Yourself
+
+TODO
+
+### Via the website
+TODO
