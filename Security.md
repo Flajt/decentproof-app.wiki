@@ -30,11 +30,8 @@ Encryption happends server side, not client side, since that seems overkill as t
 
 ## Threat Model
 
-TODO
+[Decentproof Threat Model.pdf](https://github.com/Flajt/decentproof-app/files/13417126/Decentproof.Threat.Model.pdf)
+> Feedback appreciated
 
 ## Note:
 If you happen to know some nice ressources which explain certain concepts mentioned here, please let me know! I want to make this section easy to understand for non technical people as well.
-
-
-
-
