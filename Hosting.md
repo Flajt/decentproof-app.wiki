@@ -9,6 +9,7 @@
 1. [Sentry.io](https://sentry.io) for crash and error reporting, it's hosted in the US (maybe in the future selfhost)
 2. [Cabin Analytics](https://withcabin.com), privacy friendly **web** analytics, hosted in the EU (might be replaced with a similar service in the future)
 3. [Firebase AppCheck](https://firebase.google.com/products/app-check), to verify device authenticity, powered by _Google_ (todo: replace)
+4. [mCaptcha](https://mcaptcha.org), to prevent website abuse, self hosted (todo: host on VPS or something)
 
 
 ## Why cloud functions?
