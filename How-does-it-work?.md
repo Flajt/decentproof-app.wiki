@@ -42,4 +42,7 @@ The process is rather simple:
 TODO
 
 ### Via the website
-TODO
+- Go to the [website](https://decentproof.com/verify.html)s verify page
+- Click to upload a document
+- Submitt the captcha
+- View the checkmarks at the bottom changing (it may take some time for large files)
