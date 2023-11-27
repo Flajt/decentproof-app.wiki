@@ -7,12 +7,16 @@ Running a service like this is not for free, so here a small list of the expensi
 
 - Domain Name: 15€/year = 15/12 = 1.5€/month
 - App Store Fees: 90€/year = 90/12 = 7.5€/month
-- Scaleway Secret Manager = 1.92€/year = 2*0.08€/month (dev and prod) + additional call cost not yet known.
+- Scaleway Secret Manager = 4.8€/year = 2*0.2€/month (dev and prod) + additional call cost not yet known.
 - Scaleway Function Cost = ???€/year = ???€/month
 - Scaleway E-Mail Cost = ???/year = ???/month
-- Originstamp Cost = ???/yera = ???/Month
-
-Monthly cost: 1.5 + 7.5 + 0.16 = 9.16€
+- Originstamp Cost = ???/year = ???/month
+- Cabin Analytics = 19**$**/year = 1.58 **$**/month (currently free tier)
+- Telemetry Deck = ???/year = ???/month
+- Captcha Service = 0€/year = 0€/month (for now)
+ 
+Approx total cost:
+around 9€
 
 ### Unit costs
 Costs per units of certain services
