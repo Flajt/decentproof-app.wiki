@@ -13,7 +13,7 @@ Securing the API without accounts is quite challenging. This leads me to be usin
 
 ## API Keys
 
-The keys are stored on the device with the help of KeyChain and encrypted Shared preferences. For this, the [flutter_secure_storag](https://pub.dev/packages/flutter_secure_storage) package is used. In the backend, the keys are stored via [SCW Secret Manager](https://www.scaleway.com/en/secret-manager/)
+The keys are stored on the device with the help of KeyChain and encrypted Shared preferences. For this, the [flutter_secure_storage](https://pub.dev/packages/flutter_secure_storage) package is used. In the backend, the keys are stored via [SCW Secret Manager](https://www.scaleway.com/en/secret-manager/)
 
 ## Firebase and Private Key
 The firebase and Private Key are stored in encrypted env variables. Currently, I'm also considering rotating signature keys to prevent issues in case of a hack or leak.
