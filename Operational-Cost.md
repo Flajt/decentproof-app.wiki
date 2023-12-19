@@ -1,6 +1,6 @@
 ## Cost
 
-Running a service like this is not for free, so here a small list of the expensis the whole thing is running.
+Running a service like this is not for free, so here is a small list of the expenses the whole thing is running.
 
 
 **Note:** At the time of writing there is no traffic, so there will be an update
@@ -19,7 +19,7 @@ Approx total cost:
 around 9€
 
 ### Unit costs
-Costs per units of certain services
+Costs per unit of certain services
 
 - Scaleway TEM: 1000 E-Mails = 0.25€
 - Scaleway Serverless: 100ms = 0.000000300€
@@ -30,5 +30,5 @@ NOTE: This **excludes** the time I've spent on the project.
 
 
 ### For the future
-If this projects get's resonable traffic, there will be some changes, e.g. switching from functions to dedicated VPNS and maybe the integration of a database for some additional operations like blocking etc. which will change this table
+If this project gets reasonable traffic, there will be some changes, e.g. switching from functions to dedicated VPNS and maybe the integration of a database for some additional operations like blocking, etc. which will change this table
 
