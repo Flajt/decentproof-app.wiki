@@ -12,8 +12,12 @@
 
 **Q**: How can I share my files without deleting the metadata data?<br>
 **A**: E-Mail is one option, you might also be able to upload it to e.g. Google Drive, One Drive, and similar, or just move it via USB. In the future, I will add a list of services that don't remove your metadata. Feel free to contribute to it.
+- On MacOS: If you send it to yourself via E-Mail, consider saving it into photos or music, (video files can be saved into downloads)
 
 **Q**: Why does it sometimes load so long?<br>
 **A**: It depends where you mean: Video and Audio Processing take some time, the longer the clip the longer the hashing takes, if you submit something or use the App for the first time, it will use cloud functions to make some backend calls. If there haven't been any cloud functions in use before it might take some time for it to start up.
+
+**Q**: How can I be sure my file has been submitted to Originstamp?
+**A**: Use [this](https://originstamp.com/verify/) url, click the image on the right, upload your file, you will see if it has been included or not
 
 Something missing? Open an issue with what you want to know.
