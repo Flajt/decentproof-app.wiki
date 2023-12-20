@@ -39,7 +39,17 @@ The process is rather simple:
 
 ### By Yourself
 
+#### Option 1:
+This option uses the Originstamp website, to make sure your file has been submitted there.
+> You can't verify if the file has been signed by this app, due to the data signature beeing stored by Originstamp, so proceed with a bit of caution
+- Go to [originstamp](https://originstamp.com/verify/)
+- Click the image on the right
+- Upload your file
+- Wait and review the result
+
+#### Options 2:
 TODO
+For now visit: [docs.originstamp.com](https://docs.originstamp.com/howto/verification_without_OriginStamp.html#prerequisites) and follow the steps there.
 
 ### Via the website
 - Go to the [website](https://www.decentproof.com/verify.html)s verify page
