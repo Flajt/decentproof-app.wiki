@@ -12,7 +12,7 @@ Running a service like this is not for free, so here is a small list of the expe
 - Scaleway E-Mail Cost = ???/year = ???/month
 - Originstamp Cost = ???/year = ???/month
 - Cabin Analytics = 19**$**/year = 1.58 **$**/month (currently free tier)
-- Telemetry Deck = ???/year = ???/month
+- Telemetry Deck = ???/year = ???/month (not yet imlpemented)
 - Captcha Service = 0€/year = 0€/month (for now)
  
 Approx total cost:
