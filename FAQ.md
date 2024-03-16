@@ -28,7 +28,11 @@
 **A**: **NO**, the watermark doesn't guarantee anything, everyone could just take it from this repository and add it to any image / video, 
 
 **Q**: Can I use this in legal proceedings? (e.g. lawsuits, police investigations etc.)<br>
-**A**: Maybe, but you have to keep in mind that this code hasn't been audited, so I can't guarantee that there may be ways for lawyers to argue against evidence submitted using this app (If you for any reason happen to use it successfully in a law suit let me know, I will update this section)
+**A**: Maybe, but you have to keep in mind that this code hasn't been audited (If you do and it works out let me know so I can update this section)
+
+**Q**: Is the system 100% secure?<br>
+**A**: No, it's impossible to have a 100% secure system, therefore if you have a sophisticated enough attacker, he / she will be able to compromise the application and either send false hashes, modify user requests or similar. Check out the [Security](https://github.com/Flajt/decentproof-app/wiki/Security) section to learn more. 
+
 
 **Q**: Why do you use a third party service (Originstamp) for blockchain submissions?<br>
 **A**: I don't have experience in writing smart contracts and similar, the pricing for transactions can change regularly (meaning potentially high costs), it speed up development by a bit (in the future if demand is there, I may consider creating a service from scratch)
