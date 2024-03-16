@@ -17,7 +17,11 @@
 **Q**: Why does it sometimes load so long?<br>
 **A**: It depends where you mean: Video and Audio Processing take some time, the longer the clip the longer the hashing takes, if you submit something or use the App for the first time, it will use cloud functions to make some backend calls. If there haven't been any cloud functions in use before it might take some time for it to start up.
 
-**Q**: How can I be sure my file has been submitted to Originstamp?
+**Q**: How can I be sure my file has been submitted to Originstamp?<br>
 **A**: Use [this](https://originstamp.com/verify/) url, click the image on the right, upload your file, you will see if it has been included or not
+
+**Q**: How can I view the embedded meta data?<br>
+**A**: There are a lot of services and websites which allow that (for free), just search for exif viewer
+- In the future I will also support viewing meta data in the app & website
 
 Something missing? Open an issue with what you want to know.
