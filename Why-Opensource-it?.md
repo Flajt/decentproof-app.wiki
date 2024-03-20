@@ -24,4 +24,5 @@ A set of projects I've created in order for this project to work out well.
 - [flutter_donation_buttons](https://github.com/Flajt/flutter_donation_buttons)
 - [flutter_simple_updates](https://github.com/Flajt/flutter_simple_updates)
 - [simple_mastodon_updates](https://github.com/Flajt/simple_mastodon_updates)
+- Foggy Ads, a privacy friendly advertisment platform (planned)
 
