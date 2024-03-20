@@ -7,9 +7,9 @@ The reason was quite simple:
 That's it actually.
 
 ## Why do you use a properatary provider (Originstamp)?
-<p>I have zero knowledge in working with Blockchain related tech, I'm mainly a Flutter dev slowly branching out into other things, like web , native code (Swift, Kotlin) who also does all the backend stuff by himself (also no expert).<p/>
+<p>I have zero knowledge in working with Blockchain related tech, I'm mainly a Flutter dev slowly branching out into other things,like web, native code (Swift, Kotlin) who also does all the backend stuff by himself (also no expert).<p/>
 <p>Since I don't think I will be working with Smart Contracts and Blockchain tech, I didn't want to dive to deep into that, it would have increased the time to release by <i>quite<i/> a bit.<p/>
-<p>But I tried to find a solution which is running in europe, and integrate support that you can verify things by yourself. And hey, maybe in the future if I have more than .5 users (or maybe you are an expert in Web3), we could tackle it. (Also crypto transaction pricing is quite volatile and I didn't want to spend money and additional infrastructure as well)<p/>
+<p>But I tried to find a solution which is running in europe, which supports that you can verify things by yourself. And hey, maybe in the future if I have more than .5 users (or maybe you are an expert in Web3), we could tackle it. (Also crypto transaction pricing is quite volatile and I didn't want to spend money and setup additional infrastructure as well)<p/>
 
 TLDR: 
 - Time
